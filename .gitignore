@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+node_modules/
+coverage/
+htmlcov/
+*.egg-info/
+ai-digital-worker-platform.zip
+backend/.env
+frontend/.env
+
